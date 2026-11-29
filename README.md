@@ -1,5 +1,7 @@
 # SafeRoute AI — Personal Disaster Co-pilot 🛡️ 安心避難
 
+> 🏆 **3rd place, Gemini AI Hackathon at Google Japan.** This is a finished hackathon project. It is no longer deployed, and its API keys have been removed.
+
 An offline-first, multi-agent disaster co-pilot for Japan's earthquakes, tsunamis, and
 typhoons. SafeRoute AI reads live hazard feeds, reasons about **your** personal constraints
 (language, floor, children, mobility), routes you to an official designated shelter, and
